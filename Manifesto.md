@@ -74,3 +74,5 @@ CLOSING
 Signed, 
 
 C.M. Mickley
+
+<img width="389" height="454" alt="Screenshot 2026-12-19 115329-Photoroom" src="https://github.com/user-attachments/assets/3c2098c9-a4a2-4047-818c-2f739c0e0e9a" />
