@@ -1,3 +1,4 @@
+[googled72c1d938fcfea8d (4).html](https://github.com/user-attachments/files/36860099/googled72c1d938fcfea8d.4.html)
 # Mickleyianists-of-America
 THIS GITHUB PAGE IS ONLY FOR WEB-CRAWLERS TO FIND THE WEBSITE CONTENTS!! 
 I HIGHLY encourage you use the Micklayianists of America Website found here: https://sites.google.com/view/mickleyianistsofamerica/home 
@@ -125,3 +126,15 @@ A vertical fasces (a bundle of rods bound with transverse and diagonal straps) f
 A laurel or oak wreath encircling the lower and lateral portions of the fasces.
 
 An American bald eagle perched atop the fasces, facing to the viewer's right (the fly edge), with wings displayed and extended outward toward the upper corners of the panel.
+
+
+
+
+
+
+
+
+
+
+
+google-site-verification: googled72c1d938fcfea8d.html
